@@ -1,7 +1,7 @@
 import Link from "next/link"
 
 const footerLinks = {
-  "Que Hacemos": [
+  "A que nos dedicamos": [
     "Paginas Web",
     "Apps para Celular",
     "Inteligencia Artificial",
